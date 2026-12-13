@@ -10,4 +10,4 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠁⠈⠁
 ```
 
-“Hard work beats talent when talent doesn’t work hard.”
+“Hard work beats talent when talent doesn’t work hard.” — Tim Notke
