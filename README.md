@@ -10,4 +10,4 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠁⠈⠁
 ```
 
-Builder 👷
+“I build what I wish existed, then listen to the people who use it.”
