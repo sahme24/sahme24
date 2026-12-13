@@ -10,4 +10,4 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠁⠈⠁
 ```
 
-“I build what I wish existed, then listen to the people who use it.”
+“Hard work beats talent when talent doesn’t work hard.”
